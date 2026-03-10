@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Namaste – Help is Near 🙏</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ═══ LANDING PAGE ═══════════════════════════════════════════════════════ -->
+<div class="page on" id="pg-landing">
+  <nav class="lnav">
+    <div class="lnav-in">
+      <div class="lnav-logo">🙏 Namaste</div>
+      <div style="flex:1"></div>
+      <span class="lnav-link" onclick="document.getElementById('lhow').scrollIntoView({behavior:'smooth'})">How it works</span>
+      <span class="lnav-link" onclick="document.getElementById('lpreview').scrollIntoView({behavior:'smooth'})">Browse</span>
+      <button class="btn-ghost" style="padding:8px 18px;font-size:13px;" onclick="goPage('pg-login')">Log In</button>
+      <button class="btn-p" style="padding:9px 20px;font-size:13px;" onclick="goPage('pg-signup')">Sign Up Free</button>
+    </div>
+  </nav>
+
+  <section style="background:var(--indigo);padding:96px 36px 118px;text-align:center;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background-image:radial-gradient(circle,rgba(245,184,0,.12) 1px,transparent 1px);background-size:34px 34px;pointer-events:none;"></div>
+    <svg style="position:absolute;right:-50px;top:50%;transform:translateY(-50%);width:380px;height:380px;opacity:.05;animation:mandala 55s linear infinite;" viewBox="0 0 200 200" fill="none"><circle cx="100" cy="100" r="90" stroke="white" stroke-width=".5"/><circle cx="100" cy="100" r="70" stroke="white" stroke-width=".5"/><circle cx="100" cy="100" r="50" stroke="white" stroke-width=".5"/><circle cx="100" cy="100" r="30" stroke="white" stroke-width=".5"/><line x1="10" y1="100" x2="190" y2="100" stroke="white" stroke-width=".5"/><line x1="100" y1="10" x2="100" y2="190" stroke="white" stroke-width=".5"/><line x1="27" y1="27" x2="173" y2="173" stroke="white" stroke-width=".5"/><line x1="173" y1="27" x2="27" y2="173" stroke="white" stroke-width=".5"/><polygon points="100,15 185,155 15,155" stroke="white" stroke-width=".5" fill="none"/><polygon points="100,185 15,45 185,45" stroke="white" stroke-width=".5" fill="none"/></svg>
+    <div style="position:relative;z-index:1;max-width:660px;margin:0 auto;">
+      <div style="display:inline-flex;align-items:center;gap:7px;background:rgba(232,101,10,.2);border:1px solid rgba(232,101,10,.4);border-radius:99px;padding:5px 15px;color:var(--saffron-lt);font-size:12px;font-weight:500;margin-bottom:26px;animation:fadeUp .5s ease both;"><span style="animation:pulse 2s infinite;">●</span>2,400+ help requests this month</div>
+      <h1 style="font-family:var(--font-d);font-size:clamp(42px,7vw,76px);font-weight:900;color:#fff;letter-spacing:-2px;line-height:1.04;margin-bottom:18px;animation:fadeUp .5s .1s ease both;">Help your <em style="color:var(--saffron-lt);font-style:italic;">neighbour,</em><br/>earn with heart.</h1>
+      <p style="color:rgba(255,255,255,.52);font-size:17px;line-height:1.7;font-weight:300;margin-bottom:38px;animation:fadeUp .5s .2s ease both;">Namaste connects people who need help with those who can provide it — locally, quickly, and fairly.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:fadeUp .5s .3s ease both;">
+        <button class="btn-p" style="padding:14px 32px;font-size:15px;" onclick="goPage('pg-signup')">Get Started Free →</button>
+        <button class="hbtn2" onclick="document.getElementById('lpreview').scrollIntoView({behavior:'smooth'})">Browse Requests</button>
+      </div>
+      <div style="display:flex;justify-content:center;gap:52px;flex-wrap:wrap;margin-top:60px;animation:fadeUp .5s .4s ease both;">
+        <div style="text-align:center;"><div style="font-family:var(--font-d);font-size:34px;color:var(--gold);font-weight:700;">2,400+</div><div style="font-size:11px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.1em;">Requests</div></div>
+        <div style="text-align:center;"><div style="font-family:var(--font-d);font-size:34px;color:var(--gold);font-weight:700;">₹8.6L</div><div style="font-size:11px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.1em;">Earned</div></div>
+        <div style="text-align:center;"><div style="font-family:var(--font-d);font-size:34px;color:var(--gold);font-weight:700;">94%</div><div style="font-size:11px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.1em;">Satisfied</div></div>
+        <div style="text-align:center;"><div style="font-family:var(--font-d);font-size:34px;color:var(--gold);font-weight:700;">18</div><div style="font-size:11px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.1em;">Cities</div></div>
+      </div>
+    </div>
+    <svg style="position:absolute;bottom:-1px;left:0;right:0;" viewBox="0 0 1440 56" preserveAspectRatio="none"><path d="M0,38 C360,72 1080,4 1440,38 L1440,56 L0,56 Z" fill="#FDF6EC"/></svg>
+  </section>
+
+  <section id="lhow" style="padding:76px 36px;background:var(--cream-dk);">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div class="slabel" style="margin-bottom:10px;">Simple Process</div>
+      <h2 style="font-family:var(--font-d);font-size:clamp(26px,4vw,40px);font-weight:800;letter-spacing:-1px;margin-bottom:36px;">How <em style="color:var(--saffron);font-style:italic;">Namaste</em> works</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;">
+        <div style="background:#fff;border-radius:var(--r-lg);padding:28px;border:1px solid var(--border);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='var(--shadow-warm)'" onmouseout="this.style.transform='none';this.style.boxShadow='none'"><div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--saffron);"></div><div style="font-family:var(--font-d);font-size:46px;font-weight:900;color:var(--cream-dk);line-height:1;margin-bottom:13px;">01</div><div style="font-size:24px;margin-bottom:10px;">✍️</div><div style="font-size:14px;font-weight:700;margin-bottom:6px;">Post a Request</div><div style="font-size:13px;color:var(--text-muted);line-height:1.65;">Describe what you need, set a fair price, share location.</div></div>
+        <div style="background:#fff;border-radius:var(--r-lg);padding:28px;border:1px solid var(--border);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='var(--shadow-warm)'" onmouseout="this.style.transform='none';this.style.boxShadow='none'"><div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--jade);"></div><div style="font-family:var(--font-d);font-size:46px;font-weight:900;color:var(--cream-dk);line-height:1;margin-bottom:13px;">02</div><div style="font-size:24px;margin-bottom:10px;">🔍</div><div style="font-size:14px;font-weight:700;margin-bottom:6px;">Helpers Browse</div><div style="font-size:13px;color:var(--text-muted);line-height:1.65;">Locals see your request and decide if they can help.</div></div>
+        <div style="background:#fff;border-radius:var(--r-lg);padding:28px;border:1px solid var(--border);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='var(--shadow-warm)'" onmouseout="this.style.transform='none';this.style.boxShadow='none'"><div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);"></div><div style="font-family:var(--font-d);font-size:46px;font-weight:900;color:var(--cream-dk);line-height:1;margin-bottom:13px;">03</div><div style="font-size:24px;margin-bottom:10px;">🤝</div><div style="font-size:14px;font-weight:700;margin-bottom:6px;">Connect & Help</div><div style="font-size:13px;color:var(--text-muted);line-height:1.65;">A helper accepts and you coordinate directly.</div></div>
+        <div style="background:#fff;border-radius:var(--r-lg);padding:28px;border:1px solid var(--border);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='var(--shadow-warm)'" onmouseout="this.style.transform='none';this.style.boxShadow='none'"><div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--rose);"></div><div style="font-family:var(--font-d);font-size:46px;font-weight:900;color:var(--cream-dk);line-height:1;margin-bottom:13px;">04</div><div style="font-size:24px;margin-bottom:10px;">💰</div><div style="font-size:14px;font-weight:700;margin-bottom:6px;">Get Paid</div><div style="font-size:13px;color:var(--text-muted);line-height:1.65;">Task complete? Helper earns their reward. Everyone wins.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lpreview" style="padding:76px 36px;">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:12px;">
+        <div><div class="slabel" style="margin-bottom:8px;">Live Preview</div><h2 style="font-family:var(--font-d);font-size:clamp(22px,3.5vw,36px);font-weight:800;">Recent <em style="color:var(--saffron);font-style:italic;">Help Requests</em></h2></div>
+        <button class="btn-p" style="padding:10px 20px;font-size:13px;" onclick="goPage('pg-signup')">Sign Up to Help →</button>
+      </div>
+      <div class="cgrid" id="preview-grid"></div>
+      <div style="text-align:center;margin-top:32px;"><button style="background:var(--indigo);color:#fff;border:none;border-radius:99px;padding:13px 30px;font-size:14px;font-weight:600;transition:all .2s;cursor:pointer;" onmouseover="this.style.background='var(--saffron)'" onmouseout="this.style.background='var(--indigo)'" onclick="goPage('pg-signup')">Join Namaste to see all requests →</button></div>
+    </div>
+  </section>
+
+  <footer style="background:var(--indigo);color:rgba(255,255,255,.4);padding:44px 36px 28px;text-align:center;">
+    <div style="font-family:var(--font-d);font-size:24px;color:var(--saffron);margin-bottom:9px;">🙏 Namaste</div>
+    <p style="font-size:13px;margin-bottom:18px;">Help is always near.</p>
+    <div style="font-size:12px;color:rgba(255,255,255,.18);">© 2025 Namaste Platform · MERN College Project</div>
+  </footer>
+</div>
+
+<!-- ═══ LOGIN PAGE ══════════════════════════════════════════════════════════ -->
+<div class="page" id="pg-login">
+  <div class="auth-wrap">
+    <div class="auth-left">
+      <div class="auth-dots"></div>
+      <svg class="auth-mandala" viewBox="0 0 200 200" fill="none"><circle cx="100" cy="100" r="90" stroke="white" stroke-width=".5"/><circle cx="100" cy="100" r="70" stroke="white" stroke-width=".5"/><circle cx="100" cy="100" r="50" stroke="white" stroke-width=".5"/><line x1="10" y1="100" x2="190" y2="100" stroke="white" stroke-width=".5"/><line x1="100" y1="10" x2="100" y2="190" stroke="white" stroke-width=".5"/><line x1="27" y1="27" x2="173" y2="173" stroke="white" stroke-width=".5"/><line x1="173" y1="27" x2="27" y2="173" stroke="white" stroke-width=".5"/></svg>
+      <div style="position:relative;z-index:1;">
+        <div class="auth-logo" onclick="goPage('pg-landing')">🙏 Namaste</div>
+        <div style="margin-top:48px;">
+          <div class="auth-tagline">Welcome<br/><em>back.</em></div>
+          <p class="auth-sub-text">Your community is waiting. Help requests are pouring in.</p>
+          <div class="auth-feats">
+            <div class="auth-feat"><div class="auth-feat-ic">🌍</div>Browse live help requests near you</div>
+            <div class="auth-feat"><div class="auth-feat-ic">💰</div>Earn money by helping neighbours</div>
+            <div class="auth-feat"><div class="auth-feat-ic">🙏</div>Post your own requests instantly</div>
+          </div>
+        </div>
+      </div>
+      <div class="auth-foot-stats">
+        <div><div class="asn">2.4K</div><div class="asl">Requests</div></div>
+        <div><div class="asn">₹8.6L</div><div class="asl">Earned</div></div>
+        <div><div class="asn">18</div><div class="asl">Cities</div></div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-box">
+        <h2>Log In</h2>
+        <p class="auth-switch">New here? <a onclick="goPage('pg-signup')">Create a free account →</a></p>
+        <div class="alert err" id="lerr"></div>
+        <div class="field" id="lf-em">
+          <label>Email Address</label>
+          <input type="email" id="l-email" placeholder="you@example.com" oninput="clrErr('lf-em')" onkeydown="if(event.key==='Enter')doLogin()"/>
+          <span class="ferr">Valid email required.</span>
+        </div>
+        <div class="field" id="lf-pw">
+          <label>Password</label>
+          <input type="password" id="l-pass" placeholder="Your password" oninput="clrErr('lf-pw')" onkeydown="if(event.key==='Enter')doLogin()"/>
+          <span class="ferr">Password required.</span>
+        </div>
+        <button class="btn-p btn-full" id="l-btn" onclick="doLogin()" style="margin-top:4px;">Log In</button>
+        <div class="divider">or</div>
+        <button class="demo-btn" onclick="demoLogin()">🎮 Continue with Demo Account</button>
+        <p style="text-align:center;font-size:13px;color:var(--text-muted);margin-top:18px;">No account? <a onclick="goPage('pg-signup')" style="color:var(--saffron);font-weight:600;cursor:pointer;">Sign up free</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SIGNUP PAGE ═════════════════════════════════════════════════════════ -->
+<div class="page" id="pg-signup">
+  <div class="auth-wrap">
+    <div class="auth-left">
+      <div class="auth-dots"></div>
+      <svg class="auth-mandala" viewBox="0 0 200 200" fill="none"><circle cx="100" cy="100" r="90" stroke="white" stroke-width=".5"/><circle cx="100" cy="100" r="60" stroke="white" stroke-width=".5"/><circle cx="100" cy="100" r="30" stroke="white" stroke-width=".5"/><line x1="10" y1="100" x2="190" y2="100" stroke="white" stroke-width=".5"/><line x1="100" y1="10" x2="100" y2="190" stroke="white" stroke-width=".5"/><polygon points="100,15 185,155 15,155" stroke="white" stroke-width=".5" fill="none"/><polygon points="100,185 15,45 185,45" stroke="white" stroke-width=".5" fill="none"/></svg>
+      <div style="position:relative;z-index:1;">
+        <div class="auth-logo" onclick="goPage('pg-landing')">🙏 Namaste</div>
+        <div style="margin-top:48px;">
+          <div class="auth-tagline">Join the<br/><em>community.</em></div>
+          <p class="auth-sub-text">Thousands helping each other every day. Be part of it.</p>
+          <div class="auth-feats">
+            <div class="auth-feat"><div class="auth-feat-ic">✅</div>Free to join, zero hidden fees</div>
+            <div class="auth-feat"><div class="auth-feat-ic">⚡</div>Post a request in under 2 minutes</div>
+            <div class="auth-feat"><div class="auth-feat-ic">🛡️</div>Safe, community-trusted platform</div>
+          </div>
+        </div>
+      </div>
+      <div class="auth-foot-stats">
+        <div><div class="asn">1,200+</div><div class="asl">Helpers</div></div>
+        <div><div class="asn">4.8★</div><div class="asl">Rating</div></div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-box">
+        <h2>Create Account</h2>
+        <p class="auth-switch">Have one? <a onclick="goPage('pg-login')">Log in →</a></p>
+        <div class="alert err" id="serr"></div>
+        <div class="f2">
+          <div class="field" id="sf-fn"><label>First Name</label><input type="text" id="s-fn" placeholder="Arjun" oninput="clrErr('sf-fn')"/><span class="ferr">Required.</span></div>
+          <div class="field" id="sf-ln"><label>Last Name</label><input type="text" id="s-ln" placeholder="Kumar" oninput="clrErr('sf-ln')"/><span class="ferr">Required.</span></div>
+        </div>
+        <div class="field" id="sf-em"><label>Email Address</label><input type="email" id="s-email" placeholder="you@example.com" oninput="clrErr('sf-em')"/><span class="ferr">Valid email required.</span></div>
+        <div class="field" id="sf-city"><label>City</label><input type="text" id="s-city" placeholder="Mumbai, Pune, Bangalore…" oninput="clrErr('sf-city')"/><span class="ferr">City required.</span></div>
+        <div class="field" id="sf-pw">
+          <label>Password</label>
+          <input type="password" id="s-pass" placeholder="Min. 6 characters" oninput="pstrength();clrErr('sf-pw')" onkeydown="if(event.key==='Enter')doSignup()"/>
+          <span class="ferr">Min. 6 characters.</span>
+          <div style="height:4px;border-radius:99px;background:var(--border);margin-top:6px;overflow:hidden;"><div id="pbar" style="height:100%;width:0%;border-radius:99px;transition:all .3s;"></div></div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:9px;margin-bottom:18px;font-size:13px;color:var(--text-muted);">
+          <input type="checkbox" id="s-terms" style="width:auto;margin-top:2px;accent-color:var(--saffron);"/>
+          <label for="s-terms">I agree to the <a style="color:var(--saffron);cursor:pointer;">Terms</a> and <a style="color:var(--saffron);cursor:pointer;">Privacy Policy</a></label>
+        </div>
+        <button class="btn-p btn-full" id="s-btn" onclick="doSignup()">Create Account 🙏</button>
+        <div class="divider">or</div>
+        <button class="demo-btn" onclick="demoLogin()">🎮 Continue with Demo Account</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ APP PAGE ════════════════════════════════════════════════════════════ -->
+<div class="page" id="pg-app">
+  <nav class="anav">
+    <div class="anav-in">
+      <div class="anav-logo" onclick="switchV('feed')">🙏 Namaste</div>
+      <div class="anav-tabs">
+        <button class="ntab on" id="t-feed"         onclick="switchV('feed')">🏠 Feed</button>
+        <button class="ntab"     id="t-post"         onclick="switchV('post')">✍️ Post</button>
+        <button class="ntab"     id="t-myrequests"   onclick="switchV('myrequests')">📋 My Requests</button>
+        <button class="ntab"     id="t-dashboard"    onclick="switchV('dashboard')">👤 Dashboard</button>
+      </div>
+      <div class="anav-right">
+        <button class="nbell" id="nbell" onclick="switchV('notifications')" title="Notifications">🔔<div class="ndot" id="ndot"></div></button>
+        <div style="position:relative;">
+          <button class="umenu-btn" onclick="togDrop()" id="umtog">
+            <div class="uav" id="nav-av" style="background:var(--saffron);">A</div>
+            <span class="uname" id="nav-uname">User</span>
+            <span style="font-size:10px;color:var(--text-muted);">▾</span>
+          </button>
+          <div class="udrop" id="udrop">
+            <button class="ditem" onclick="switchV('dashboard');closeDrop()">👤 My Profile</button>
+            <button class="ditem" onclick="switchV('myrequests');closeDrop()">📋 My Requests</button>
+            <button class="ditem" onclick="switchV('notifications');closeDrop()">🔔 Notifications</button>
+            <div class="dsep"></div>
+            <button class="ditem danger" onclick="logout()">🚪 Log Out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- VIEW: FEED -->
+  <div class="view on" id="v-feed">
+    <div class="hbar">
+      <div class="hbar-dots"></div>
+      <div class="hbar-in">
+        <h1>Good day, <em id="greeting-name">Friend</em> 🙏</h1>
+        <p>Browse help requests near you — or post your own.</p>
+        <div class="hbar-acts">
+          <button class="hbtn1" onclick="switchV('post')">+ Post a Request</button>
+          <button class="hbtn2" onclick="document.getElementById('feed-area').scrollIntoView({behavior:'smooth'})">Browse Feed ↓</button>
+        </div>
+      </div>
+    </div>
+    <div class="vinr" id="feed-area">
+      <div class="shead">
+        <div><div class="slabel">Live Requests</div><h2 class="sh2">Help <em>Feed</em></h2></div>
+        <div class="frow" id="frow">
+          <button class="fchip on" data-f="all">All</button>
+          <button class="fchip" data-f="open">Open</button>
+          <button class="fchip" data-f="in-progress">In Progress</button>
+          <button class="fchip" data-f="done">Completed</button>
+        </div>
+      </div>
+      <div class="cgrid" id="feed-grid"></div>
+      <button class="lmore" id="lmore-btn">Load more ↓</button>
+    </div>
+  </div>
+
+  <!-- VIEW: POST -->
+  <div class="view" id="v-post">
+    <div class="vinr">
+      <div class="slabel">New Request</div>
+      <h2 class="sh2" style="margin-bottom:28px;">Post a <em>Help Request</em></h2>
+      <div class="ppanel">
+        <div class="pp-title">What do you need help with?</div>
+        <div class="pp-sub">Be specific — better descriptions attract faster helpers.</div>
+        <div class="alert err" id="perr"></div>
+        <div class="alert ok"  id="pok"></div>
+        <div style="margin-bottom:17px;">
+          <label style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:rgba(255,255,255,.5);margin-bottom:9px;display:block;">Category</label>
+          <div class="catgrid" id="cat-grid">
+            <button class="catbtn" data-c="Moving"><span class="ci">📦</span>Moving</button>
+            <button class="catbtn" data-c="Teaching"><span class="ci">📚</span>Teaching</button>
+            <button class="catbtn" data-c="Repairs"><span class="ci">🔧</span>Repairs</button>
+            <button class="catbtn" data-c="Shopping"><span class="ci">🛒</span>Shopping</button>
+            <button class="catbtn" data-c="Tech"><span class="ci">💻</span>Tech Help</button>
+            <button class="catbtn" data-c="Other"><span class="ci">✨</span>Other</button>
+          </div>
+        </div>
+        <div class="field"><label>Request Title *</label><input type="text" id="pf-title" placeholder="e.g. Help me move furniture" maxlength="100"/></div>
+        <div class="field"><label>Description *</label><textarea id="pf-desc" rows="4" placeholder="Describe exactly what you need. More detail = faster helpers." maxlength="1000"></textarea></div>
+        <div class="f2">
+          <div class="field"><label>Price (₹) *</label><input type="number" id="pf-price" placeholder="e.g. 300" min="0"/></div>
+          <div class="field"><label>Your Name</label><input type="text" id="pf-name" placeholder="Auto from profile"/></div>
+        </div>
+        <div class="field">
+          <label>Location *</label>
+          <div class="loc-row">
+            <input type="number" id="pf-lat" placeholder="Latitude" step="any"/>
+            <input type="number" id="pf-lng" placeholder="Longitude" step="any"/>
+            <button class="detect-btn" id="det-btn" onclick="detectLoc()">📍 Detect</button>
+          </div>
+        </div>
+        <button class="btn-p btn-full" id="p-submit" onclick="submitPost()" style="margin-top:8px;"><span id="p-submit-txt">🙏 Post Help Request</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW: MY REQUESTS -->
+  <div class="view" id="v-myrequests">
+    <div class="vinr">
+      <div class="shead">
+        <div><div class="slabel">Your Activity</div><h2 class="sh2">My <em>Requests</em></h2></div>
+        <button class="btn-p" style="padding:9px 18px;font-size:13px;" onclick="switchV('post')">+ New</button>
+      </div>
+      <div class="mrlist" id="mr-list"></div>
+    </div>
+  </div>
+
+  <!-- VIEW: DASHBOARD -->
+  <div class="view" id="v-dashboard">
+    <div class="vinr">
+      <div class="slabel" style="margin-bottom:10px;">Your Account</div>
+      <h2 class="sh2" style="margin-bottom:26px;"><em>Dashboard</em></h2>
+      <div class="pcard">
+        <div class="ph">
+          <div class="pav" id="d-av" style="background:var(--saffron);">A</div>
+          <div><div class="pname" id="d-name">—</div><div class="pemail" id="d-email">—</div><div class="pbadge">✅ Verified Member</div></div>
+        </div>
+        <div class="pstats">
+          <div class="pstat"><div class="pstat-n" id="ps-posted">0</div><div class="pstat-l">Posted</div></div>
+          <div class="pstat"><div class="pstat-n" id="ps-helped">0</div><div class="pstat-l">Helped</div></div>
+          <div class="pstat"><div class="pstat-n" id="ps-earned">₹0</div><div class="pstat-l">Earned</div></div>
+        </div>
+      </div>
+      <div class="dgrid">
+        <div class="dcard"><div class="dcard-ic" style="background:rgba(232,101,10,.1);">📋</div><div class="dcard-n" id="dc-total">0</div><div class="dcard-l">Total Requests</div></div>
+        <div class="dcard"><div class="dcard-ic" style="background:rgba(42,157,111,.1);">✅</div><div class="dcard-n" id="dc-open">0</div><div class="dcard-l">Open</div></div>
+        <div class="dcard"><div class="dcard-ic" style="background:rgba(245,184,0,.1);">🤝</div><div class="dcard-n" id="dc-off">0</div><div class="dcard-l">Offers Made</div></div>
+        <div class="dcard"><div class="dcard-ic" style="background:rgba(224,92,122,.1);">⭐</div><div class="dcard-n" id="dc-rat">New</div><div class="dcard-l">Rating</div></div>
+      </div>
+      <button onclick="logout()" style="background:rgba(224,92,122,.1);color:var(--rose);border:1.5px solid rgba(224,92,122,.25);border-radius:99px;padding:10px 22px;font-size:14px;font-weight:600;transition:all .2s;" onmouseover="this.style.background='var(--rose)';this.style.color='#fff'" onmouseout="this.style.background='rgba(224,92,122,.1)';this.style.color='var(--rose)'">🚪 Log Out</button>
+    </div>
+  </div>
+
+  <!-- VIEW: NOTIFICATIONS -->
+  <div class="view" id="v-notifications">
+    <div class="vinr">
+      <div class="shead">
+        <div><div class="slabel">Updates</div><h2 class="sh2"><em>Notifications</em></h2></div>
+        <button class="btn-ghost" style="padding:8px 16px;font-size:13px;" onclick="markAllRead()">Mark all read</button>
+      </div>
+      <div class="nlist" id="n-list"></div>
+    </div>
+  </div>
+</div><!-- end pg-app -->
+
+<!-- MODAL -->
+<div class="mover" id="mover" onclick="closeMod(event)">
+  <div class="mbox">
+    <button class="mclose" onclick="closeMod()">✕</button>
+    <div class="mprice" id="m-price"></div>
+    <h3 id="m-title"></h3>
+    <p id="m-desc"></p>
+    <div class="minfo">
+      <div class="mii"><div class="ml">Status</div><div class="mv" id="m-status"></div></div>
+      <div class="mii"><div class="ml">Posted By</div><div class="mv" id="m-auth"></div></div>
+      <div class="mii"><div class="ml">Category</div><div class="mv" id="m-cat"></div></div>
+      <div class="mii"><div class="ml">Location</div><div class="mv" id="m-loc"></div></div>
+    </div>
+    <div class="mbtns" id="mbtns"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- CHATBOT -->
+<button class="cfab" id="cfab" onclick="togChat()"><div class="rp"></div>🙏</button>
+<div class="cwin" id="cwin">
+  <div class="chead">
+    <div class="chav">🤖</div>
+    <div><div class="chname">Namaste Bot</div><div class="chst">Online</div></div>
+    <button class="cxbtn" onclick="togChat()">✕</button>
+  </div>
+  <div class="cmsgs" id="cmsgs"></div>
+  <div class="cqrow">
+    <button class="qc" onclick="qsend('How does this work?')">How it works</button>
+    <button class="qc" onclick="qsend('How do I post?')">How to post</button>
+    <button class="qc" onclick="qsend('Is it free?')">Free?</button>
+  </div>
+  <div class="cinrow">
+    <input class="cinp" id="cinp" placeholder="Ask anything…" onkeydown="if(event.key==='Enter')sendChat()"/>
+    <button class="csendbtn" onclick="sendChat()">➤</button>
+  </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
